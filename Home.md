@@ -1,6 +1,8 @@
 Welcome to the Web-Hacking wiki!
 
-# 진행상황
 
-- [1 Week](https://github.com/junnie082/Web-Hacking/wiki/1-Week)
+# 회의록 
+- [Week 1](https://github.com/junnie082/Web-Hacking/wiki/Week1)
 
+# 스터디 진행 상황
+- [Week 1]()
