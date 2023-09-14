@@ -7,8 +7,6 @@
   * 2-2 IT 기본 용어
 
 
-# Done
-
 # Members
 
 # Due Date 
