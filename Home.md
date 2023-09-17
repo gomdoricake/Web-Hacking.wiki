@@ -7,5 +7,27 @@ Welcome to the Web-Hacking wiki!
 # 스터디 진행 상황
 - [Study - Week 1](https://github.com/junnie082/Web-Hacking/wiki/Study%E2%80%90Week1)
 
+
+# Rate of Progress
+| |  전효정 | 최형종 | 손영진 | 변현수 |
+| :---: | :---: | :---: | :---: |  :---: |
+|  Week 01 |  |  |  |  |
+|  Week 02 |  |  |  |  |
+|  Week 03 |  |  |  |  |
+|  Week 04 |  |  |  |  |
+|  Week 05 |  |  |  |  |
+|  Week 06 |  |  |  |  |
+|  Week 07 |  |  |  |  |
+|  Week 08 |  |  |  |  |
+|  Week 09 |  |  |  |  |
+|  Week 10 |  |  |  |  |
+|  Week 11 |  |  |  |  |
+  
+✅: 완료  
+❌: 실패   
+1️⃣, 2️⃣, 3️⃣: 달성한 목표의 갯수 
+
+
 # Members
+
 - [전효정](https://github.com/junnie082/Web-Hacking/wiki/전효정)
