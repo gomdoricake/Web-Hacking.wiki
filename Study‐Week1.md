@@ -9,7 +9,7 @@
 # Contents
 
 # Members
-- [전효정](https://github.com/junnie082/Web-Hacking/wiki/전효정\)Week1)
+- [전효정 Week1](https://github.com/junnie082/Web-Hacking/wiki/전효정\)Week1)
 
 # Due Date 
 2023.09.22.(금)
