@@ -8,4 +8,4 @@ Welcome to the Web-Hacking wiki!
 - [Study - Week 1](https://github.com/junnie082/Web-Hacking/wiki/Study%E2%80%90Week1)
 
 # Members
-- [전효정]()
+- [전효정](https://github.com/junnie082/Web-Hacking/wiki/전효정)
