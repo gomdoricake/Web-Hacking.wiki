@@ -12,14 +12,14 @@
 
 오리진은 `프로토콜(Protocol, Scheme)`, `포트(Port)`, `호스트(Host)`로 구성된다. 구성 요소가 모두 일치해야 동일한 오리진이라고 한다.  
 
-ex) https://same-origin.com/  라는 오리진과 비교했을 때 
+ex) `https://same-origin.com/`  라는 오리진과 비교했을 때 
 
 | URL | 결과 | 이유 |
 |:----|:----|:----|
-|https://same-origin.com/frame.html|Same Origin|Path만 다름|
-|http://same-origin.com/frame.html|Cross Origin|Scheme이 다름|
-|https://cross.same-origin.com/frame.html|Cross Origin|Host가 다름|
-|https://same-origin.com:1234/|Cross Origin|Port가 다름|
+|`https://same-origin.com/frame.html`|Same Origin|Path만 다름|
+|`http://same-origin.com/frame.html`|Cross Origin|Scheme이 다름|
+|`https://cross.same-origin.com/frame.html`|Cross Origin|Host가 다름|
+|`https://same-origin.com:1234/`|Cross Origin|Port가 다름|
 
 
 SOP는 `Cross Origin`이 아닌 `Same Origin`일 때만 정보를 읽을 수 있도록 해준다. 
@@ -36,10 +36,10 @@ SOP는 `Cross Origin`이 아닌 `Same Origin`일 때만 정보를 읽을 수 있
 
 특정 포털 사이트가 카페, 블로그, 메일 서비스를 아래의 주소로 운영하고 있다고 하자. 각 서비스의 Host가 다르기 때문에 브라우저는 각 사이트의 오리진이 다르다고 인식한다.
 
-* 카페: https://cafe.dreamhack.io
-* 블로그: https://blog.dreamhack.io
-* 메일: https://mail.dreamhack.io
-* 메인: https://dreamhack.io
+* 카페: `https://cafe.dreamhack.io`
+* 블로그: `https://blog.dreamhack.io`
+* 메일: `https://mail.dreamhack.io`
+* 메인: `https://dreamhack.io`
 
 이용자가 수신한 메일의 개수를 메인 페이지에 출력하려면, 개발자는 메인 페이지에서 메일 서비스에 관련된 리소스를 요청하도록 해야 한다. 두 사이트는 오리진이 다르므로 SOP를 적용받지 않고 리소스를 공유할 방법이 필요하다. 
 
