@@ -9,7 +9,7 @@
 4. 건의 사항
   드림핵 문제 풀이. Issue 에 풀이 방법 올리기? 
   - 댓글과 공식적인 풀이를 활용해서 해결. 
-  - 드림핵 워게임 [prpreg](https://dreamhack.io/wargame/challenges/873) 풀어보기
+  - 드림핵 워게임 [phpreg](https://dreamhack.io/wargame/challenges/873) 풀어보기
   - 파이썬 문법 공부하기
   - 2주에 1번씩 Issue에 문제 올리고 모임전까지 해결해오기
 # Date
