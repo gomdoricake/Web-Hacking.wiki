@@ -13,7 +13,7 @@ Welcome to the Web-Hacking wiki!
 # Rate of Progress
 | |  전효정 | 최형종 | 손영진 | 변현수 |
 | :---: | :---: | :---: | :---: |  :---: |
-|  Week 01 |  |  |  |  |
+|  Week 01 | ✅ | ✅ | ✅ |  |
 |  Week 02 |  |  |  |  |
 |  Week 03 |  |  |  |  |
 |  Week 04 |  |  |  |  |
