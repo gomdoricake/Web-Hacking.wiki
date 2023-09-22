@@ -32,5 +32,5 @@ Welcome to the Web-Hacking wiki!
 # Members
 
 - [전효정](https://github.com/junnie082/Web-Hacking/wiki/전효정)
-- [최형종]()
+- [최형종](https://github.com/junnie082/Web-Hacking/wiki/최형종)
 - [손영진]()
