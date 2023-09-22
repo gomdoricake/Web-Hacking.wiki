@@ -6,7 +6,6 @@
   * 2-1 해킹의 개념
   * 2-2 IT 기본 용어
 
-# Contents
 
 # Members
 - [전효정 1주차](https://github.com/junnie082/Web-Hacking/wiki/전효정\)Week1)
