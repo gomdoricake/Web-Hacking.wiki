@@ -12,6 +12,7 @@
   - 드림핵 워게임 [phpreg](https://dreamhack.io/wargame/challenges/873) 풀어보기
   - 파이썬 문법 공부하기
   - 2주에 1번씩 형종씨가 Issue에 문제 올려주시면 나머지가 모임전까지 해결해오기
+  - 다음 CTF 참여하기
 
 # Date
 2023.09.22.(금)
