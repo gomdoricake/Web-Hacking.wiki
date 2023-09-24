@@ -1,1 +1,1 @@
-- [드림핵 STAGE4 Cross-Site-Scripting (XSS)](https://dreamhack.io/lecture/courses/173)
+- [드림핵 STAGE4 Cross-Site-Scripting (XSS)](https://github.com/junnie082/Web-Hacking/wiki/드림핵-STAGE4-Cross%E2%80%90Site%E2%80%90Scripting-(XSS))
