@@ -90,5 +90,5 @@ window.open("http://hacker.dreamhack.io/")
 
 
 
-
+[xss-2 해결 방법](https://dreamhack.io/forum/qna/3721)
 
