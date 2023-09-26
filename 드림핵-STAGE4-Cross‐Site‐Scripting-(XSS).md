@@ -92,7 +92,7 @@ window.open("http://hacker.dreamhack.io/")
 
 ## 깨달음
 
-[xss-2를 xss-1 방법 대로 풀면 안되는 이유 1](https://dreamhack.io/wargame/writeups/12140)
+[xss-2를 xss-1 방법 대로 풀면 안되는 이유 1](https://dreamhack.io/wargame/writeups/12140)  
 [xss-2를 xss-1 방법 대로 풀면 안되는 이유 2](https://dreamhack.io/forum/qna/1198)  
 [xss-2 해결 방법](https://dreamhack.io/forum/qna/3721)
 
