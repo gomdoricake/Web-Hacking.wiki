@@ -1,4 +1,4 @@
 - [드림핵 STAGE4 Cross-Site-Scripting (XSS)](https://github.com/junnie082/Web-Hacking/wiki/드림핵-STAGE4-Cross%E2%80%90Site%E2%80%90Scripting-(XSS))
 - [드림핵 STAGE5 Cross Site Request Forgery (CSRF)](https://github.com/junnie082/Web-Hacking/wiki/드림핵-STAGE5-Cross-Site-Request-Forgery-(CSRF))
-- [웹 해킹 첫걸음 3-1 <Linux를 사용하는 이유>, 3-2 <Linux와 Windows의 차이>](https://github.com/junnie082/Web-Hacking/wiki/웹-해킹-첫걸음-3%E2%80%901--Linux를-사용하는-이유,-3%E2%80%902-Linux와-Windows의-차이)
+- [웹 해킹 첫걸음 3-1 <Linux를 사용하는 이유>](https://github.com/junnie082/Web-Hacking/wiki/웹-해킹-첫걸음-3%E2%80%901--Linux를-사용하는-이유,-3%E2%80%902-Linux와-Windows의-차이)
 - [웹 해킹 첫걸음 3-2 <Linux와 Windows의 차이>](https://github.com/junnie082/Web-Hacking/wiki/웹-해킹-첫걸음-3%E2%80%902--Linux와-Windows의-차이-)
