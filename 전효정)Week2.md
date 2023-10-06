@@ -3,4 +3,4 @@
 - [웹 해킹 첫걸음 2-3 <웹 서비스의 이해>](https://github.com/junnie082/Web-Hacking/wiki/웹-해킹-첫걸음-2%E2%80%903-웹-서비스의-이해)
 - [웹 해킹 첫걸음 3-1 <Linux를 사용하는 이유>](https://github.com/junnie082/Web-Hacking/wiki/웹-해킹-첫걸음-3%E2%80%901---Linux를-사용하는-이유-)
 - [웹 해킹 첫걸음 3-2 <Linux와 Windows의 차이>](https://github.com/junnie082/Web-Hacking/wiki/웹-해킹-첫걸음-3%E2%80%902--Linux와-Windows의-차이)
-- [웹 해킹 첫걸음 3-3 <Linux 기본 명령어 익히기>]()
+- [웹 해킹 첫걸음 3-3 <Linux 기본 명령어 익히기>](https://github.com/junnie082/Web-Hacking/wiki/웹-해킹-첫걸음-3%E2%80%903-Linux-기본-명령어-익히기)
