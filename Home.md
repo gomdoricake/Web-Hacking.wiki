@@ -36,3 +36,4 @@ Welcome to the Web-Hacking wiki!
 - [전효정](https://github.com/junnie082/Web-Hacking/wiki/전효정)
 - [최형종](https://github.com/junnie082/Web-Hacking/wiki/최형종)
 - [손영진](https://github.com/junnie082/Web-Hacking/wiki/손영진)
+- [최대호]()
