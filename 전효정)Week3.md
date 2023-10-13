@@ -1,6 +1,6 @@
-- 참고 자료
+## 참고 자료
 
-1. SQL Injection/No Injection 
+1. SQL Injection(simple_sqli)/No Injection(Mango)
   - https://learn.dreamhack.io/200#8
   - https://dreamhack.io/forum/qna/1349
   - https://dreamhack.io/forum/qna/1349
