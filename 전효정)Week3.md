@@ -7,6 +7,7 @@
   - https://learn.dreamhack.io/200#8
   - https://dreamhack.io/forum/qna/3610/
   - https://dreamhack.io/forum/qna/2625/
+  - https://dreamhack.io/forum/qna/1349
 
 3. command-injection-1
   - https://dreamhack.io/forum/qna/2889/
