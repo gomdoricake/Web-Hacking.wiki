@@ -12,19 +12,19 @@ Welcome to the Web-Hacking wiki!
 
 
 # 멤버별 진행 상황
-| |  전효정 | 최형종 | 손영진 | 최대호 | 변현수 |
-| :---: | :---: | :---: | :---: |  :---: | :---: |
-|  Week 01 | ✅ | ✅ | ✅ |  | |
-|  Week 02 | ✅ | ✅ | ✅ | ✅ | |
-|  Week 03 | ✅ | ✅ | ✅ | ✅ | | |
-|  Week 04 |  |  |  |  | | |
-|  Week 05 |  |  |  |  | | |
-|  Week 06 |  |  |  |  | | |
-|  Week 07 |  |  |  |  | | |
-|  Week 08 |  |  |  |  | | |
-|  Week 09 |  |  |  |  | | |
-|  Week 10 |  |  |  |  | | |
-|  Week 11 |  |  |  |  | | |
+| |  전효정 | 최형종 | 손영진 | 최대호 | 홍근호 | 변현수 |
+| :---: | :---: | :---: | :---: |  :---: | :---: | :---: |
+|  Week 01 | ✅ | ✅ | ✅ |  | | |
+|  Week 02 | ✅ | ✅ | ✅ | ✅ | | |
+|  Week 03 | ✅ | ✅ | ✅ | ✅ | | | |
+|  Week 04 |  |  |  |  | | | |
+|  Week 05 |  |  |  |  | | | |
+|  Week 06 |  |  |  |  | | | |
+|  Week 07 |  |  |  |  | | | |
+|  Week 08 |  |  |  |  | | | |
+|  Week 09 |  |  |  |  | | | |
+|  Week 10 |  |  |  |  | | | |
+|  Week 11 |  |  |  |  | | | |
   
 ✅: 완료  
 ❌: 실패   
@@ -37,3 +37,4 @@ Welcome to the Web-Hacking wiki!
 - [최형종](https://github.com/junnie082/Web-Hacking/wiki/최형종)
 - [손영진](https://github.com/junnie082/Web-Hacking/wiki/손영진)
 - [최대호](https://github.com/junnie082/Web-Hacking/wiki/최대호)
+- [홍근호]()
