@@ -32,8 +32,9 @@ Welcome to the Web-Hacking wiki!
 1️⃣, 2️⃣, 3️⃣: 달성한 목표의 갯수 
 
 맥북에서 가상머신 실행하는 법: 
-* https://www.lainyzine.com/ko/article/how-to-use-virtual-machines-on-apple-silicon-mac/
 * https://ssunw.tistory.com/entry/M1-mac-가상환경에-Linux-설치하기UTM-Ubuntu
+* https://www.lainyzine.com/ko/article/how-to-use-virtual-machines-on-apple-silicon-mac/
+
 
 # Members
 
