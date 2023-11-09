@@ -31,6 +31,7 @@ Welcome to the Web-Hacking wiki!
 ❌: 실패   
 1️⃣, 2️⃣, 3️⃣: 달성한 목표의 갯수 
 
+맥북에서 가상머신 실행하는 법: https://www.lainyzine.com/ko/article/how-to-install-ubuntu-linux/
 
 # Members
 
