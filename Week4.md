@@ -20,7 +20,7 @@ https://kshind.tistory.com/47
 * mysql 설치하기: https://velog.io/@seungsang00/Ubuntu-우분투에-MySQL-설치하기
 
 
-## 해결못한 문제
+## 해결하지 못한 문제
 
 test.php 파일을 만들고 http://localhost/test.php 에 접속했더니 화면에 아무것도 나타나지 않는다. 왜 그런 것일까?
 몇 시간 삽질해도 뚜렷한 답은 못찾았다. 
