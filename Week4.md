@@ -31,3 +31,6 @@ php 코드가 executing 되는 게 아니고 화면에 php 코드 자체가 렌�
 
 ---> 아 드디어... 해결책 사이트:  
 https://linuxconfig.org/linux-apache-not-executing-php-files-solution
+
+php.ini 파일 수정
+https://itcenter.yju.ac.kr/xe_board_tech_linux/6208
