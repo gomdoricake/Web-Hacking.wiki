@@ -25,5 +25,7 @@ https://kshind.tistory.com/47
 test.php 파일을 만들고 http://localhost/test.php 에 접속했더니 화면에 아무것도 나타나지 않는다. 왜 그런 것일까?
 몇 시간 삽질해도 뚜렷한 답은 못찾았다. 
 
+php 코드가 executing 되는 게 아니고 화면에 php 코드 자체가 렌더링 된다. 왜 그런 걸까?
+
 ---> 아 드디어... 해결책 사이트:  
 https://linuxconfig.org/linux-apache-not-executing-php-files-solution
