@@ -1,3 +1,5 @@
+## 드림핵 문제들에 대한 해답
+
 1. image-storage
 
 https://man-25-1.tistory.com/127
@@ -11,6 +13,14 @@ https://mokpo.tistory.com/29
 https://kshind.tistory.com/47
 
 
+## 에러를 해결할 때 참고한 자료
+
 * 아파치 서버 구동 에러 해결: https://velog.io/@jiyoung/Apache  
 * php.ini 위치 찾기: https://4wxyz.tistory.com/entry/리눅스-php-phpini-파일-위치-찾기
 * mysql 설치하기: https://velog.io/@seungsang00/Ubuntu-우분투에-MySQL-설치하기
+
+
+## 해결못한 문제
+
+test.php 파일을 만들고 http://localhost/test.php 에 접속했더니 화면에 아무것도 나타나지 않는다. 왜 그런 것일까?
+몇 시간 삽질해도 뚜렷한 답은 못찾았다. 
