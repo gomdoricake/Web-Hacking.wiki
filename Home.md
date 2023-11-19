@@ -11,6 +11,7 @@ Welcome to the Web-Hacking wiki!
 - [Study - Week 3](https://github.com/junnie082/Web-Hacking/wiki/Study%E2%80%90Week3)
 - [Study - Week 4](https://github.com/junnie082/Web-Hacking/wiki/Study%E2%80%90Week4)
 - [Study - Week 5](https://github.com/junnie082/Web-Hacking/wiki/Study-%E2%80%90-Week5)
+- [Study - Week 6](https://github.com/junnie082/Web-Hacking/wiki/Study-%E2%80%90-Week6)
 
 # 멤버별 진행 상황
 | |  전효정 | 최형종 | 손영진 | 최대호 | 홍근호 | 변현수 |
