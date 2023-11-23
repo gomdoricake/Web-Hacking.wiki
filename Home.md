@@ -20,7 +20,7 @@ Welcome to the Web-Hacking wiki!
 |  Week 02 | ✅ | ✅ | ✅ | ✅ | | |
 |  Week 03 | ✅ | ✅ | ✅ | ✅ | | | |
 |  Week 04 | ✅ |  |  |  | | | |
-|  Week 05 |  |  |  |  | | | |
+|  Week 05 | ✅ |  |  |  | | | |
 |  Week 06 |  |  |  |  | | | |
 |  Week 07 |  |  |  |  | | | |
 |  Week 08 |  |  |  |  | | | |
